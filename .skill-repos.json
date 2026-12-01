@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "触发条件：用户提及 Lighthouse、轻量应用服务器或轻量服务器，或请求检查/创建/管理/部署 Lighthouse 实例、部署应用到 Lighthouse、管理相关资源。"
+}
